@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grocery Shop Profit/Loss</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Grocery Shop Daily Profit/Loss</h1>
+    </header>
+    <main>
+      <!-- Robot Assistant Section -->
+      <div class="assistant">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwAEk2sYCN2dEsaFbPTsVw4XNxQUeQVUyOaQ&s" alt="Robot Assistant" class="robot-image">
+        <div class="message" id="assistant-message">
+          Welcome! Let me help you understand the data.
+        </div>
+        <button id="next-button" class="next-button">Next</button>
+      </div>
+
+      <!-- Table Section -->
+      <table>
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Revenue</th>
+            <th>Expenses</th>
+            <th>Profit/Loss</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>2023-10-01</td>
+            <td>$1200</td>
+            <td>$800</td>
+            <td class="profit">+$400</td>
+          </tr>
+          <tr>
+            <td>2023-10-02</td>
+            <td>$1000</td>
+            <td>$850</td>
+            <td class="profit">+$150</td>
+          </tr>
+          <tr>
+            <td>2023-10-03</td>
+            <td>$900</td>
+            <td>$950</td>
+            <td class="loss">-$50</td>
+          </tr>
+          <tr>
+            <td>2023-10-04</td>
+            <td>$1100</td>
+            <td>$700</td>
+            <td class="profit">+$400</td>
+          </tr>
+          <tr>
+            <td>2023-10-05</td>
+            <td>$1300</td>
+            <td>$900</td>
+            <td class="profit">+$400</td>
+          </tr>
+        </tbody>
+      </table>
+    </main>
+    <footer>
+      <p>&copy; 2023 Grocery Shop. All rights reserved.</p>
+    </footer>
+  </div>
+
+  <!-- JavaScript for Assistant -->
+  <script>
+    const messages = [
+      "Welcome! Let me help you understand the data.",
+      "On 2023-10-01, the shop made a profit of $400.",
+      "On 2023-10-02, the profit was $150.",
+      "On 2023-10-03, the shop incurred a loss of $50.",
+      "On 2023-10-04, the profit was $400 again.",
+      "On 2023-10-05, the shop made a profit of $400."
+    ];
+
+    let currentMessageIndex = 0;
+    const assistantMessage = document.getElementById('assistant-message');
+    const nextButton = document.getElementById('next-button');
+
+    nextButton.addEventListener('click', () => {
+      currentMessageIndex = (currentMessageIndex + 1) % messages.length;
+      assistantMessage.textContent = messages[currentMessageIndex];
+    });
+  </script>
+</body>
+</html>

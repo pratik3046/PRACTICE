@@ -1,0 +1,96 @@
+/* Reset basic margin and padding */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body, html {
+    height: 100%;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #000;
+}
+
+/* The container for the solar system */
+.solar-system {
+    position: relative;
+    width: 600px;
+    height: 600px;
+    border-radius: 50%;
+    overflow: hidden;
+    animation: rotateBackground 100s linear infinite;
+}
+
+/* The Sun in the center */
+.sun {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 120px;
+    height: 120px;
+    background-color: yellow;
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    box-shadow: 0 0 20px rgba(255, 255, 0, 0.7);
+}
+
+/* Orbiting planets */
+.planet {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform-origin: center;
+}
+
+.planet-inner {
+    width: 50px;
+    height: 50px;
+    background-color: #4f86f7;
+    border-radius: 50%;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+}
+
+/* Planet orbits with different radii */
+.orbit1 {
+    width: 200px;
+    height: 200px;
+    animation: rotateOrbit 15s linear infinite;
+}
+.orbit2 {
+    width: 300px;
+    height: 300px;
+    animation: rotateOrbit 25s linear infinite;
+}
+.orbit3 {
+    width: 400px;
+    height: 400px;
+    animation: rotateOrbit 35s linear infinite;
+}
+.orbit4 {
+    width: 500px;
+    height: 500px;
+    animation: rotateOrbit 45s linear infinite;
+}
+
+/* Animation for rotating the background */
+@keyframes rotateBackground {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+/* Animation for planets orbiting the Sun */
+@keyframes rotateOrbit {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}

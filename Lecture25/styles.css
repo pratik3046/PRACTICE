@@ -1,0 +1,25 @@
+
+.box{
+    height: 100px;
+     width: 100px;
+     background-color: firebrick;
+     border: 5px  solid rgb(36, 168, 24);
+     display: flex;
+     justify-content: center;
+     align-items: center;
+
+     margin: auto;
+     margin-top: 30%;
+     transition-property: all;
+             transition-duration: 1s;
+             transition-delay: 0s;
+             transition-timing-function: ease-in-out;
+
+}
+.box:hover{
+    /* transform: rotate(-360deg);
+    transform: scale(2); */
+    /* transform: skew(45deg);
+*/
+transform: matrix(1,2,3,3,2,1);
+}

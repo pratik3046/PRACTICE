@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ANIMATIONS</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .container{
+        width: 100vw;
+        height: 100vh;
+        background-color: antiquewhite;
+        border: 10px solid red;
+        }
+        .box{
+            width:200px;
+        height: 200px;
+        background-color: rgb(255, 82, 3);
+        border: 10px solid rgb(210, 255, 120) ;
+        box-shadow: 10px 0px 3px  rgb(139, 142, 135);
+        border-radius: 203px;
+        position: relative;
+        animation-name: circlemovement;
+        animation-duration: 5s;
+        animation-delay: 2s;
+        animation-iteration-count:10;
+        animation-timing-function: cubic-bezier(1, 1, 1, 1);
+        animation-direction: alternate;
+        /* animation-fill-mode: forwards; */
+        }
+        /* @keyframes rightmovement {
+            from{
+             top:0;
+             left:0;
+            }
+            to{
+                top:0;
+                left:1200px;
+            }
+        } */
+         @keyframes circlemovement{
+            0%{
+                top: 0;
+                left: 199px;
+            }
+           10%{
+                top: 0;
+                left: 287px;
+            }
+            20%{
+                top: 333px;
+                left: 299px;
+            }
+            40%{
+                top: 77px;
+                left: 99px;
+            }
+            60%{
+                top: 166px;
+                left: 299px;
+            }
+            99%{
+                top: 0;
+                left: 777px;
+            }
+         }
+        </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+        
+        </div>
+
+    </div>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Grocery Shop with Shopkeeper</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Grocery Shop 3D View -->
+        <div class="shop">
+            <div class="shelf" id="shelf1">Fruits</div>
+            <div class="shelf" id="shelf2">Vegetables</div>
+            <div class="shelf" id="shelf3">Dairy</div>
+        </div>
+
+        <!-- Shopkeeper's Speech Bubble -->
+        <div class="speech-bubble" id="shopkeeperSpeech">Hello! Welcome to our store!</div>
+
+        <!-- Profit and Loss Panel -->
+        <div class="profit-loss">
+            <h2>Daily Profit and Loss</h2>
+            <div class="stats">
+                <p>Profit: <span id="profit">0</span></p>
+                <p>Loss: <span id="loss">0</span></p>
+                <p>Net: <span id="net">0</span></p>
+            </div>
+            <button id="updateStats">Update Stats</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

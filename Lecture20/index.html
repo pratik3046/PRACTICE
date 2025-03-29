@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>flexbox</title>
+    <style>
+        .container{
+            background-color: rgb(209, 134, 212);
+            border: 2px solid rgba(64, 16, 113, 0.171);
+            margin: 2px;
+            padding: 2px;
+            display: flex;
+            flex-direction: row;
+            /* flex-wrap:wrap; */
+        /* justify-content: center; */
+           align-items: center;
+           align-content: center;
+           height: 1000px;
+
+        }
+        .box{
+            height: 200px;
+            width: 200px;
+            border: 2px solid rgb(0, 0, 0);
+            margin: 2px;
+            padding: 2px;
+           
+        }
+        #box1{
+          background-color: rgb(132, 222, 222);
+          flex-basis: 400px;
+          align-self: end;
+        }
+        #box2{
+            background-color: bisque;
+            flex-shrink: 4; 
+        }
+        #box3{
+            background-color: beige;
+        }
+        #box4{
+            background-color: rgb(77, 139, 193);
+            flex-grow: 10;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box" id="box1">box 1</div>
+        <div class="box" id="box2">box 2</div>
+        <div class="box" id="box3">box 3</div>
+        <div class="box" id="box4">box 4</div>
+    </div>
+</body>
+</html>
